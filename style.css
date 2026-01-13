@@ -1,0 +1,117 @@
+body {
+	padding: 40px;
+}
+header {
+	display: flex;
+	flex-direction: row;
+	justify-content: space-between;
+	margin-bottom: 30px;
+}
+.bar {
+	display: flex;
+	gap: 20px;
+}
+.Future {
+	display: flex;
+	flex-direction: column;
+	width: 70%;
+}
+.text {
+	display: flex;
+	flex-direction: row;
+}
+.b {
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+}
+.grandir {
+	font-size: 56px;
+}
+button {
+	background: var(--colors-red-500, #f15d51);
+	padding: 20px;
+	border: none;
+	width: 50%;
+	font-size: 16px;
+}
+.box {
+	display: flex;
+	flex-direction: row;
+	gap: 20px;
+}
+.black {
+	background: var(--colors-navy-950, #00001a);
+	padding: 10px;
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+	width: 30%;
+}
+.black h3 {
+	color: var(--colors-white, #ffffff);
+}
+.black p {
+	color: var(--colors-grey-300, #c5c6ce);
+}
+.black h1 {
+	color: var(--colors-gold-400, #e9aa52);
+}
+hr {
+	width: 100%;
+}
+h1 {
+	margin: 0;
+}
+.aligne {
+	display: flex;
+	flex-direction: row;
+	justify-content: space-between;
+	margin-top: 50px;
+	width: 100%;
+}
+.mini {
+	display: flex;
+	flex-direction: row;
+	gap: 10px;
+}
+.mini h1 {
+	color: var(--colors-red-500, #f15d51);
+}
+.mini p {
+	color: var(--colors-navy-600, #5e607a);
+}
+#couleur {
+	color: var(--colors-red-500, #f15d51);
+}
+table {
+	margin-top: 30px;
+
+	width: 100%;
+}
+
+th {
+	width: 20%;
+	align-items: flex-start;
+	text-align: start;
+}
+.the {
+	background-color: #000000;
+	color: #ffffff;
+	border-collapse: collapse;
+}
+
+tr {
+	height: 45px;
+}
+span,
+h1,
+h2,
+h3,
+table,
+p {
+	font-family: "Inter";
+}
+.mini img {
+	width: 30%;
+}
